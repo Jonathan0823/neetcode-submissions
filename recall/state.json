@@ -679,6 +679,16 @@
         "max-water-container",
         "non-cyclical-number"
       ]
+    },
+    "2026-11-29": {
+      "created_at": "2026-11-28T22:42:31.604867+00:00",
+      "issue_number": 91,
+      "problem_id": "same-binary-tree",
+      "problem_ids": [
+        "same-binary-tree",
+        "depth-of-binary-tree",
+        "kth-largest-element-in-an-array"
+      ]
     }
   },
   "daily_issues": {
@@ -1449,6 +1459,15 @@
         "max-water-container",
         "non-cyclical-number"
       ]
+    },
+    "91": {
+      "day": "2026-11-29",
+      "problem_id": "same-binary-tree",
+      "problem_ids": [
+        "same-binary-tree",
+        "depth-of-binary-tree",
+        "kth-largest-element-in-an-array"
+      ]
     }
   },
   "editor_provenance": {
@@ -1797,9 +1816,7 @@
       "updated_at": "2026-11-28T06:49:32Z"
     }
   },
-  "pending_acknowledgements": [
-    90
-  ],
+  "pending_acknowledgements": [],
   "problems": {
     "4sum": {
       "active": true,
