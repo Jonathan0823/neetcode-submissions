@@ -1817,7 +1817,7 @@
     },
     "91": {
       "actor": "Jonathan0823",
-      "updated_at": "2026-11-29T00:49:38Z"
+      "updated_at": "2026-11-29T00:53:02Z"
     }
   },
   "pending_acknowledgements": [],
@@ -2742,12 +2742,12 @@
     },
     "same-binary-tree": {
       "active": true,
-      "interval_days": 2,
-      "last_rating": "hint",
-      "last_reviewed_at": "2026-10-31T06:54:44Z",
-      "next_due": "2026-11-02",
-      "review_count": 2,
-      "updated_at": "2026-10-31T06:54:44Z"
+      "interval_days": 3,
+      "last_rating": "remembered",
+      "last_reviewed_at": "2026-11-29T00:53:02Z",
+      "next_due": "2026-12-02",
+      "review_count": 3,
+      "updated_at": "2026-11-29T00:53:02Z"
     },
     "search-2d-matrix": {
       "active": true,
