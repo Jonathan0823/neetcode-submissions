@@ -834,6 +834,13 @@
   },
   {
     "active": true,
+    "first_submission_at": "2026-11-29T07:16:10+07:00",
+    "id": "valid-parenthesis-string",
+    "path": "Data Structures & Algorithms/valid-parenthesis-string",
+    "slug": "valid-parenthesis-string"
+  },
+  {
+    "active": true,
     "first_submission_at": "2026-10-05T05:20:48+07:00",
     "id": "valid-sudoku",
     "path": "Data Structures & Algorithms/valid-sudoku",
