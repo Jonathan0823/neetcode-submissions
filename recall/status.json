@@ -1,14 +1,14 @@
 {
-  "last_queue_generated": "2026-11-29",
-  "last_sync": "2026-11-29T22:10:22.342554+00:00",
+  "last_queue_generated": "2026-11-30",
+  "last_sync": "2026-11-29T23:01:23.676220+00:00",
   "pending_acknowledgements": 0,
   "queue_count": 3,
-  "queue_issue": 91,
-  "queue_problem": "same-binary-tree",
+  "queue_issue": 92,
+  "queue_problem": "linked-list-cycle-detection",
   "queue_problem_ids": [
-    "same-binary-tree",
-    "depth-of-binary-tree",
-    "kth-largest-element-in-an-array"
+    "linked-list-cycle-detection",
+    "palindromic-substrings",
+    "permutation-string"
   ],
   "rebuild_at": "2026-09-22T02:53:01.430029+00:00",
   "review_errors": [],
