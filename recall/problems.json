@@ -330,6 +330,13 @@
   },
   {
     "active": true,
+    "first_submission_at": "2026-11-30T05:10:12+07:00",
+    "id": "insert-new-interval",
+    "path": "Data Structures & Algorithms/insert-new-interval",
+    "slug": "insert-new-interval"
+  },
+  {
+    "active": true,
     "first_submission_at": "2026-09-29T05:15:09+07:00",
     "id": "invert-a-binary-tree",
     "path": "Data Structures & Algorithms/invert-a-binary-tree",

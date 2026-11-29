@@ -1820,9 +1820,7 @@
       "updated_at": "2026-11-29T01:00:58Z"
     }
   },
-  "pending_acknowledgements": [
-    91
-  ],
+  "pending_acknowledgements": [],
   "problems": {
     "4sum": {
       "active": true,
@@ -2246,6 +2244,15 @@
       "next_due": "2026-11-06",
       "review_count": 1,
       "updated_at": "2026-11-04T01:59:47Z"
+    },
+    "insert-new-interval": {
+      "active": true,
+      "interval_days": 0,
+      "last_rating": null,
+      "last_reviewed_at": null,
+      "next_due": "2026-12-01",
+      "review_count": 0,
+      "updated_at": null
     },
     "invert-a-binary-tree": {
       "active": true,
