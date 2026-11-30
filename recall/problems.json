@@ -533,6 +533,13 @@
   },
   {
     "active": true,
+    "first_submission_at": "2026-12-01T04:56:06+07:00",
+    "id": "merge-intervals",
+    "path": "Data Structures & Algorithms/merge-intervals",
+    "slug": "merge-intervals"
+  },
+  {
+    "active": true,
     "first_submission_at": "2026-10-19T14:04:15+07:00",
     "id": "merge-sorted-array",
     "path": "Data Structures & Algorithms/merge-sorted-array",
