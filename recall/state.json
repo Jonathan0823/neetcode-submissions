@@ -1837,6 +1837,10 @@
     "91": {
       "actor": "Jonathan0823",
       "updated_at": "2026-11-29T01:00:58Z"
+    },
+    "92": {
+      "actor": "Jonathan0823",
+      "updated_at": "2026-11-30T06:45:23Z"
     }
   },
   "pending_acknowledgements": [],
@@ -2392,12 +2396,12 @@
     },
     "linked-list-cycle-detection": {
       "active": true,
-      "interval_days": 2,
-      "last_rating": "hint",
-      "last_reviewed_at": "2026-11-01T11:33:06Z",
-      "next_due": "2026-11-03",
-      "review_count": 3,
-      "updated_at": "2026-11-01T11:33:06Z"
+      "interval_days": 3,
+      "last_rating": "remembered",
+      "last_reviewed_at": "2026-11-30T06:45:23Z",
+      "next_due": "2026-12-03",
+      "review_count": 4,
+      "updated_at": "2026-11-30T06:45:23Z"
     },
     "longest-common-prefix": {
       "active": true,
