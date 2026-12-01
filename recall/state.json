@@ -699,6 +699,16 @@
         "palindromic-substrings",
         "permutation-string"
       ]
+    },
+    "2026-12-01": {
+      "created_at": "2026-12-01T07:34:05.798096+00:00",
+      "issue_number": 93,
+      "problem_id": "decode-ways",
+      "problem_ids": [
+        "decode-ways",
+        "design-twitter-feed",
+        "longest-repeating-substring-with-replacement"
+      ]
     }
   },
   "daily_issues": {
@@ -1486,6 +1496,15 @@
         "linked-list-cycle-detection",
         "palindromic-substrings",
         "permutation-string"
+      ]
+    },
+    "93": {
+      "day": "2026-12-01",
+      "problem_id": "decode-ways",
+      "problem_ids": [
+        "decode-ways",
+        "design-twitter-feed",
+        "longest-repeating-substring-with-replacement"
       ]
     }
   },

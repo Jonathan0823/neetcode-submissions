@@ -1,14 +1,14 @@
 {
-  "last_queue_generated": "2026-11-30",
-  "last_sync": "2026-11-30T22:13:56.361349+00:00",
+  "last_queue_generated": "2026-12-01",
+  "last_sync": "2026-12-01T07:34:05.798096+00:00",
   "pending_acknowledgements": 0,
   "queue_count": 3,
-  "queue_issue": 92,
-  "queue_problem": "linked-list-cycle-detection",
+  "queue_issue": 93,
+  "queue_problem": "decode-ways",
   "queue_problem_ids": [
-    "linked-list-cycle-detection",
-    "palindromic-substrings",
-    "permutation-string"
+    "decode-ways",
+    "design-twitter-feed",
+    "longest-repeating-substring-with-replacement"
   ],
   "rebuild_at": "2026-09-22T02:53:01.430029+00:00",
   "review_errors": [],
