@@ -596,6 +596,13 @@
   },
   {
     "active": true,
+    "first_submission_at": "2026-12-02T05:24:18+07:00",
+    "id": "non-overlapping-intervals",
+    "path": "Data Structures & Algorithms/non-overlapping-intervals",
+    "slug": "non-overlapping-intervals"
+  },
+  {
+    "active": true,
     "first_submission_at": "2026-11-21T05:26:49+07:00",
     "id": "number-of-one-bits",
     "path": "Data Structures & Algorithms/number-of-one-bits",

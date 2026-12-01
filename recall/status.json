@@ -1,7 +1,7 @@
 {
   "last_queue_generated": "2026-12-01",
-  "last_sync": "2026-12-01T13:16:21.771051+00:00",
-  "pending_acknowledgements": 1,
+  "last_sync": "2026-12-01T22:24:38.610545+00:00",
+  "pending_acknowledgements": 0,
   "queue_count": 3,
   "queue_issue": 93,
   "queue_problem": "decode-ways",
@@ -13,8 +13,8 @@
   "rebuild_at": "2026-09-22T02:53:01.430029+00:00",
   "review_errors": [],
   "scheduler_version": 1,
-  "submission_folders": 126,
-  "tracked_problems": 126,
+  "submission_folders": 127,
+  "tracked_problems": 127,
   "unsynced": 0,
   "version": 1
 }

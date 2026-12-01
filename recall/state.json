@@ -1866,9 +1866,7 @@
       "updated_at": "2026-12-01T13:15:45Z"
     }
   },
-  "pending_acknowledgements": [
-    93
-  ],
+  "pending_acknowledgements": [],
   "problems": {
     "4sum": {
       "active": true,
@@ -2634,6 +2632,15 @@
       "next_due": "2026-12-01",
       "review_count": 5,
       "updated_at": "2026-11-28T06:49:32Z"
+    },
+    "non-overlapping-intervals": {
+      "active": true,
+      "interval_days": 0,
+      "last_rating": null,
+      "last_reviewed_at": null,
+      "next_due": "2026-12-03",
+      "review_count": 0,
+      "updated_at": null
     },
     "number-of-one-bits": {
       "active": true,
