@@ -701,7 +701,7 @@
       ]
     },
     "2026-12-01": {
-      "created_at": "2026-12-01T07:34:05.798096+00:00",
+      "created_at": "2026-12-01T07:34:10Z",
       "issue_number": 93,
       "problem_id": "decode-ways",
       "problem_ids": [
