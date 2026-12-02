@@ -533,6 +533,13 @@
   },
   {
     "active": true,
+    "first_submission_at": "2026-12-03T05:14:40+07:00",
+    "id": "meeting-schedule-ii",
+    "path": "Data Structures & Algorithms/meeting-schedule-ii",
+    "slug": "meeting-schedule-ii"
+  },
+  {
+    "active": true,
     "first_submission_at": "2026-12-01T04:56:06+07:00",
     "id": "merge-intervals",
     "path": "Data Structures & Algorithms/merge-intervals",

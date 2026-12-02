@@ -2575,6 +2575,15 @@
       "review_count": 4,
       "updated_at": "2026-11-15T03:35:14Z"
     },
+    "meeting-schedule-ii": {
+      "active": true,
+      "interval_days": 0,
+      "last_rating": null,
+      "last_reviewed_at": null,
+      "next_due": "2026-12-04",
+      "review_count": 0,
+      "updated_at": null
+    },
     "merge-intervals": {
       "active": true,
       "interval_days": 0,
