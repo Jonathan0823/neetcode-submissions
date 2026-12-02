@@ -1889,9 +1889,7 @@
       "updated_at": "2026-12-02T07:54:30Z"
     }
   },
-  "pending_acknowledgements": [
-    94
-  ],
+  "pending_acknowledgements": [],
   "problems": {
     "4sum": {
       "active": true,
