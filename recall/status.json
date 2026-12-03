@@ -1,14 +1,14 @@
 {
-  "last_queue_generated": "2026-12-03",
-  "last_sync": "2026-12-03T08:49:35.485262+00:00",
+  "last_queue_generated": "2026-12-04",
+  "last_sync": "2026-12-03T18:40:50.409216+00:00",
   "pending_acknowledgements": 0,
   "queue_count": 3,
-  "queue_issue": 95,
-  "queue_problem": "last-stone-weight",
+  "queue_issue": 96,
+  "queue_problem": "time-based-key-value-store",
   "queue_problem_ids": [
-    "last-stone-weight",
-    "lowest-common-ancestor-in-binary-search-tree",
-    "subtree-of-a-binary-tree"
+    "time-based-key-value-store",
+    "4sum",
+    "implement-prefix-tree"
   ],
   "rebuild_at": "2026-09-22T02:53:01.430029+00:00",
   "review_errors": [],
