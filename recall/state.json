@@ -1906,6 +1906,10 @@
     "94": {
       "actor": "Jonathan0823",
       "updated_at": "2026-12-02T07:54:30Z"
+    },
+    "95": {
+      "actor": "Jonathan0823",
+      "updated_at": "2026-12-03T01:35:26Z"
     }
   },
   "pending_acknowledgements": [],
@@ -2434,12 +2438,12 @@
     },
     "last-stone-weight": {
       "active": true,
-      "interval_days": 3,
+      "interval_days": 6,
       "last_rating": "remembered",
-      "last_reviewed_at": "2026-11-02T06:01:00Z",
-      "next_due": "2026-11-05",
-      "review_count": 4,
-      "updated_at": "2026-11-02T06:01:00Z"
+      "last_reviewed_at": "2026-12-03T01:35:26Z",
+      "next_due": "2026-12-09",
+      "review_count": 5,
+      "updated_at": "2026-12-03T01:35:26Z"
     },
     "length-of-last-word": {
       "active": true,
