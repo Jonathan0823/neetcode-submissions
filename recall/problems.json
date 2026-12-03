@@ -358,6 +358,13 @@
   },
   {
     "active": true,
+    "first_submission_at": "2026-12-03T09:19:47+07:00",
+    "id": "is-subsequence",
+    "path": "Data Structures & Algorithms/is-subsequence",
+    "slug": "is-subsequence"
+  },
+  {
+    "active": true,
     "first_submission_at": "2026-11-12T05:21:50+07:00",
     "id": "islands-and-treasure",
     "path": "Data Structures & Algorithms/islands-and-treasure",

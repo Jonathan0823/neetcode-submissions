@@ -1912,9 +1912,7 @@
       "updated_at": "2026-12-03T02:09:37Z"
     }
   },
-  "pending_acknowledgements": [
-    95
-  ],
+  "pending_acknowledgements": [],
   "problems": {
     "4sum": {
       "active": true,
@@ -2374,6 +2372,15 @@
       "next_due": "2026-12-01",
       "review_count": 5,
       "updated_at": "2026-11-25T06:59:32Z"
+    },
+    "is-subsequence": {
+      "active": true,
+      "interval_days": 0,
+      "last_rating": null,
+      "last_reviewed_at": null,
+      "next_due": "2026-12-04",
+      "review_count": 0,
+      "updated_at": null
     },
     "islands-and-treasure": {
       "active": true,
