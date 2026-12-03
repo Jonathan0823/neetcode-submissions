@@ -729,6 +729,13 @@
   },
   {
     "active": true,
+    "first_submission_at": "2026-12-03T09:29:02+07:00",
+    "id": "replace-elements-with-greatest-element-on-right-side",
+    "path": "Data Structures & Algorithms/replace-elements-with-greatest-element-on-right-side",
+    "slug": "replace-elements-with-greatest-element-on-right-side"
+  },
+  {
+    "active": true,
     "first_submission_at": "2026-09-14T05:14:42+07:00",
     "id": "reverse-a-linked-list",
     "path": "Data Structures & Algorithms/reverse-a-linked-list",
