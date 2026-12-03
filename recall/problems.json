@@ -603,6 +603,13 @@
   },
   {
     "active": true,
+    "first_submission_at": "2026-12-03T15:49:18+07:00",
+    "id": "n-ary-tree-postorder-traversal",
+    "path": "Data Structures & Algorithms/n-ary-tree-postorder-traversal",
+    "slug": "n-ary-tree-postorder-traversal"
+  },
+  {
+    "active": true,
     "first_submission_at": "2026-09-07T05:02:22+07:00",
     "id": "non-cyclical-number",
     "path": "Data Structures & Algorithms/non-cyclical-number",
