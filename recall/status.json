@@ -1,14 +1,14 @@
 {
-  "last_queue_generated": "2026-12-04",
-  "last_sync": "2026-12-04T08:05:16.215778+00:00",
+  "last_queue_generated": "2026-12-05",
+  "last_sync": "2026-12-04T23:42:00.820877+00:00",
   "pending_acknowledgements": 0,
   "queue_count": 3,
-  "queue_issue": 96,
-  "queue_problem": "time-based-key-value-store",
+  "queue_issue": 97,
+  "queue_problem": "maximum-product-subarray",
   "queue_problem_ids": [
-    "time-based-key-value-store",
-    "4sum",
-    "implement-prefix-tree"
+    "maximum-product-subarray",
+    "minimum-stack",
+    "search-2d-matrix"
   ],
   "rebuild_at": "2026-09-22T02:53:01.430029+00:00",
   "review_errors": [],
