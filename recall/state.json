@@ -1932,10 +1932,12 @@
     },
     "96": {
       "actor": "Jonathan0823",
-      "updated_at": "2026-12-04T07:40:00Z"
+      "updated_at": "2026-12-04T07:53:07Z"
     }
   },
-  "pending_acknowledgements": [],
+  "pending_acknowledgements": [
+    96
+  ],
   "problems": {
     "4sum": {
       "active": true,
@@ -2364,10 +2366,10 @@
       "active": true,
       "interval_days": 2,
       "last_rating": "hint",
-      "last_reviewed_at": "2026-11-04T01:59:47Z",
-      "next_due": "2026-11-06",
-      "review_count": 1,
-      "updated_at": "2026-11-04T01:59:47Z"
+      "last_reviewed_at": "2026-12-04T07:53:17Z",
+      "next_due": "2026-12-06",
+      "review_count": 2,
+      "updated_at": "2026-12-04T07:53:17Z"
     },
     "insert-new-interval": {
       "active": true,
@@ -3039,10 +3041,10 @@
       "active": true,
       "interval_days": 2,
       "last_rating": "hint",
-      "last_reviewed_at": "2026-11-03T07:09:59Z",
-      "next_due": "2026-11-05",
-      "review_count": 2,
-      "updated_at": "2026-11-03T07:09:59Z"
+      "last_reviewed_at": "2026-12-04T07:53:17Z",
+      "next_due": "2026-12-06",
+      "review_count": 3,
+      "updated_at": "2026-12-04T07:53:17Z"
     },
     "top-k-elements-in-list": {
       "active": true,
