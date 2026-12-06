@@ -1971,6 +1971,10 @@
     "96": {
       "actor": "Jonathan0823",
       "updated_at": "2026-12-04T07:53:17Z"
+    },
+    "98": {
+      "actor": "Jonathan0823",
+      "updated_at": "2026-12-06T00:05:01Z"
     }
   },
   "pending_acknowledgements": [],
@@ -2751,12 +2755,12 @@
     },
     "minimum-stack": {
       "active": true,
-      "interval_days": 12,
+      "interval_days": 24,
       "last_rating": "remembered",
-      "last_reviewed_at": "2026-10-25T02:31:22Z",
-      "next_due": "2026-11-06",
-      "review_count": 3,
-      "updated_at": "2026-10-25T02:31:22Z"
+      "last_reviewed_at": "2026-12-06T00:05:01Z",
+      "next_due": "2026-12-30",
+      "review_count": 4,
+      "updated_at": "2026-12-06T00:05:01Z"
     },
     "missing-number": {
       "active": true,
