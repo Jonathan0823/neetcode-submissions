@@ -848,6 +848,13 @@
   },
   {
     "active": true,
+    "first_submission_at": "2026-12-07T05:01:23+07:00",
+    "id": "sum-of-two-integers",
+    "path": "Data Structures & Algorithms/sum-of-two-integers",
+    "slug": "sum-of-two-integers"
+  },
+  {
+    "active": true,
     "first_submission_at": "2026-11-15T06:21:04+07:00",
     "id": "surrounded-regions",
     "path": "Data Structures & Algorithms/surrounded-regions",
