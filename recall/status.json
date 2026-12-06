@@ -1,14 +1,14 @@
 {
-  "last_queue_generated": "2026-12-06",
-  "last_sync": "2026-12-06T22:04:19.307554+00:00",
+  "last_queue_generated": "2026-12-07",
+  "last_sync": "2026-12-06T23:07:23.264772+00:00",
   "pending_acknowledgements": 0,
   "queue_count": 3,
-  "queue_issue": 98,
-  "queue_problem": "maximum-product-subarray",
+  "queue_issue": 99,
+  "queue_problem": "evaluate-reverse-polish-notation",
   "queue_problem_ids": [
-    "maximum-product-subarray",
-    "minimum-stack",
-    "search-2d-matrix"
+    "evaluate-reverse-polish-notation",
+    "reverse-a-linked-list",
+    "three-integer-sum"
   ],
   "rebuild_at": "2026-09-22T02:53:01.430029+00:00",
   "review_errors": [],
