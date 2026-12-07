@@ -1997,10 +1997,12 @@
     },
     "99": {
       "actor": "Jonathan0823",
-      "updated_at": "2026-12-07T07:17:45Z"
+      "updated_at": "2026-12-07T12:15:24Z"
     }
   },
-  "pending_acknowledgements": [],
+  "pending_acknowledgements": [
+    99
+  ],
   "problems": {
     "4sum": {
       "active": true,
@@ -2337,12 +2339,12 @@
     },
     "evaluate-reverse-polish-notation": {
       "active": true,
-      "interval_days": 3,
+      "interval_days": 6,
       "last_rating": "remembered",
-      "last_reviewed_at": "2026-11-04T01:59:47Z",
-      "next_due": "2026-11-07",
-      "review_count": 4,
-      "updated_at": "2026-11-04T01:59:47Z"
+      "last_reviewed_at": "2026-12-07T12:15:24Z",
+      "next_due": "2026-12-13",
+      "review_count": 5,
+      "updated_at": "2026-12-07T12:15:24Z"
     },
     "find-duplicate-integer": {
       "active": true,
