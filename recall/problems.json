@@ -771,6 +771,13 @@
   },
   {
     "active": true,
+    "first_submission_at": "2026-12-08T04:58:48+07:00",
+    "id": "reverse-integer",
+    "path": "Data Structures & Algorithms/reverse-integer",
+    "slug": "reverse-integer"
+  },
+  {
+    "active": true,
     "first_submission_at": "2026-10-07T05:13:37+07:00",
     "id": "reverse-string",
     "path": "Data Structures & Algorithms/reverse-string",
