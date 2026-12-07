@@ -1,6 +1,6 @@
 {
   "last_queue_generated": "2026-12-07",
-  "last_sync": "2026-12-07T07:00:52.765390+00:00",
+  "last_sync": "2026-12-07T07:17:51.898078+00:00",
   "pending_acknowledgements": 0,
   "queue_count": 3,
   "queue_issue": 99,
@@ -11,7 +11,9 @@
     "three-integer-sum"
   ],
   "rebuild_at": "2026-09-22T02:53:01.430029+00:00",
-  "review_errors": [],
+  "review_errors": [
+    "Issue #99: edit attribution is unavailable or unauthorized"
+  ],
   "scheduler_version": 1,
   "submission_folders": 135,
   "tracked_problems": 135,
