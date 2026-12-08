@@ -2023,9 +2023,7 @@
       "updated_at": "2026-12-07T12:15:24Z"
     }
   },
-  "pending_acknowledgements": [
-    100
-  ],
+  "pending_acknowledgements": [],
   "problems": {
     "4sum": {
       "active": true,
@@ -2143,6 +2141,15 @@
       "next_due": "2026-12-15",
       "review_count": 4,
       "updated_at": "2026-11-21T03:09:55Z"
+    },
+    "buy-and-sell-crypto-with-cooldown": {
+      "active": true,
+      "interval_days": 0,
+      "last_rating": null,
+      "last_reviewed_at": null,
+      "next_due": "2026-12-10",
+      "review_count": 0,
+      "updated_at": null
     },
     "car-fleet": {
       "active": true,
