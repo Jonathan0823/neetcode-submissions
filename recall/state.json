@@ -1648,7 +1648,7 @@
     },
     "100": {
       "actor": "Jonathan0823",
-      "updated_at": "2026-12-08T06:48:37Z"
+      "updated_at": "2026-12-08T08:51:56Z"
     },
     "11": {
       "actor": "Jonathan0823",
@@ -2023,7 +2023,9 @@
       "updated_at": "2026-12-07T12:15:24Z"
     }
   },
-  "pending_acknowledgements": [],
+  "pending_acknowledgements": [
+    100
+  ],
   "problems": {
     "4sum": {
       "active": true,
@@ -3242,12 +3244,12 @@
     },
     "word-break": {
       "active": true,
-      "interval_days": 0,
-      "last_rating": null,
-      "last_reviewed_at": null,
-      "next_due": "2026-11-07",
-      "review_count": 0,
-      "updated_at": null
+      "interval_days": 2,
+      "last_rating": "hint",
+      "last_reviewed_at": "2026-12-08T08:51:56Z",
+      "next_due": "2026-12-10",
+      "review_count": 1,
+      "updated_at": "2026-12-08T08:51:56Z"
     }
   },
   "scheduler_version": 1,
