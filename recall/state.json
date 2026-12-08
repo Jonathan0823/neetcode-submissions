@@ -1648,7 +1648,7 @@
     },
     "100": {
       "actor": "Jonathan0823",
-      "updated_at": "2026-12-08T06:34:56Z"
+      "updated_at": "2026-12-08T06:48:37Z"
     },
     "11": {
       "actor": "Jonathan0823",
@@ -3170,12 +3170,12 @@
     },
     "top-k-elements-in-list": {
       "active": true,
-      "interval_days": 2,
-      "last_rating": "hint",
-      "last_reviewed_at": "2026-11-05T01:34:56Z",
-      "next_due": "2026-11-07",
-      "review_count": 4,
-      "updated_at": "2026-11-05T01:34:56Z"
+      "interval_days": 3,
+      "last_rating": "remembered",
+      "last_reviewed_at": "2026-12-08T06:48:37Z",
+      "next_due": "2026-12-11",
+      "review_count": 5,
+      "updated_at": "2026-12-08T06:48:37Z"
     },
     "two-integer-sum": {
       "active": true,
