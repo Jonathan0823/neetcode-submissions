@@ -2210,6 +2210,15 @@
       "review_count": 1,
       "updated_at": "2026-12-02T07:22:26Z"
     },
+    "coin-change-ii": {
+      "active": true,
+      "interval_days": 0,
+      "last_rating": null,
+      "last_reviewed_at": null,
+      "next_due": "2026-12-11",
+      "review_count": 0,
+      "updated_at": null
+    },
     "combination-target-sum": {
       "active": true,
       "interval_days": 2,
