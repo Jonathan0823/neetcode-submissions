@@ -2046,9 +2046,7 @@
       "updated_at": "2026-12-07T12:15:24Z"
     }
   },
-  "pending_acknowledgements": [
-    101
-  ],
+  "pending_acknowledgements": [],
   "problems": {
     "4sum": {
       "active": true,
