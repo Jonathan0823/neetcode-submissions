@@ -1,14 +1,14 @@
 {
-  "last_queue_generated": "2026-12-08",
-  "last_sync": "2026-12-08T22:13:31.905009+00:00",
+  "last_queue_generated": "2026-12-09",
+  "last_sync": "2026-12-09T02:22:56.535064+00:00",
   "pending_acknowledgements": 0,
   "queue_count": 3,
-  "queue_issue": 100,
-  "queue_problem": "top-k-elements-in-list",
+  "queue_issue": 101,
+  "queue_problem": "baseball-game",
   "queue_problem_ids": [
-    "top-k-elements-in-list",
-    "two-integer-sum",
-    "word-break"
+    "baseball-game",
+    "design-word-search-data-structure",
+    "longest-increasing-subsequence"
   ],
   "rebuild_at": "2026-09-22T02:53:01.430029+00:00",
   "review_errors": [],
