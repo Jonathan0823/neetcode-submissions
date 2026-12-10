@@ -883,6 +883,13 @@
   },
   {
     "active": true,
+    "first_submission_at": "2026-12-11T04:57:00+07:00",
+    "id": "target-sum",
+    "path": "Data Structures & Algorithms/target-sum",
+    "slug": "target-sum"
+  },
+  {
+    "active": true,
     "first_submission_at": "2026-10-16T05:19:44+07:00",
     "id": "task-scheduling",
     "path": "Data Structures & Algorithms/task-scheduling",

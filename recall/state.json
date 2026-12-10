@@ -3205,6 +3205,15 @@
       "review_count": 0,
       "updated_at": null
     },
+    "target-sum": {
+      "active": true,
+      "interval_days": 0,
+      "last_rating": null,
+      "last_reviewed_at": null,
+      "next_due": "2026-12-12",
+      "review_count": 0,
+      "updated_at": null
+    },
     "task-scheduling": {
       "active": true,
       "interval_days": 2,
