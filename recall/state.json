@@ -1694,7 +1694,7 @@
     },
     "102": {
       "actor": "Jonathan0823",
-      "updated_at": "2026-12-10T02:50:41Z"
+      "updated_at": "2026-12-10T03:22:41Z"
     },
     "11": {
       "actor": "Jonathan0823",
@@ -2069,7 +2069,9 @@
       "updated_at": "2026-12-07T12:15:24Z"
     }
   },
-  "pending_acknowledgements": [],
+  "pending_acknowledgements": [
+    102
+  ],
   "problems": {
     "4sum": {
       "active": true,
@@ -2415,12 +2417,12 @@
     },
     "eating-bananas": {
       "active": true,
-      "interval_days": 3,
+      "interval_days": 6,
       "last_rating": "remembered",
-      "last_reviewed_at": "2026-11-06T02:17:33Z",
-      "next_due": "2026-11-09",
-      "review_count": 3,
-      "updated_at": "2026-11-06T02:17:33Z"
+      "last_reviewed_at": "2026-12-10T03:22:41Z",
+      "next_due": "2026-12-16",
+      "review_count": 4,
+      "updated_at": "2026-12-10T03:22:41Z"
     },
     "evaluate-reverse-polish-notation": {
       "active": true,
