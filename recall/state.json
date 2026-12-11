@@ -2092,9 +2092,7 @@
       "updated_at": "2026-12-07T12:15:24Z"
     }
   },
-  "pending_acknowledgements": [
-    103
-  ],
+  "pending_acknowledgements": [],
   "problems": {
     "4sum": {
       "active": true,
@@ -2552,6 +2550,15 @@
       "last_rating": null,
       "last_reviewed_at": null,
       "next_due": "2026-12-01",
+      "review_count": 0,
+      "updated_at": null
+    },
+    "interleaving-string": {
+      "active": true,
+      "interval_days": 0,
+      "last_rating": null,
+      "last_reviewed_at": null,
+      "next_due": "2026-12-13",
       "review_count": 0,
       "updated_at": null
     },
