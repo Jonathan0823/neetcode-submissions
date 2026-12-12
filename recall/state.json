@@ -1740,7 +1740,7 @@
     },
     "104": {
       "actor": "Jonathan0823",
-      "updated_at": "2026-12-12T15:43:55Z"
+      "updated_at": "2026-12-12T15:44:50Z"
     },
     "11": {
       "actor": "Jonathan0823",
@@ -2115,7 +2115,9 @@
       "updated_at": "2026-12-07T12:15:24Z"
     }
   },
-  "pending_acknowledgements": [],
+  "pending_acknowledgements": [
+    104
+  ],
   "problems": {
     "4sum": {
       "active": true,
@@ -2524,12 +2526,12 @@
     },
     "guess-number-higher-or-lower": {
       "active": true,
-      "interval_days": 3,
+      "interval_days": 6,
       "last_rating": "remembered",
-      "last_reviewed_at": "2026-11-07T02:45:51Z",
-      "next_due": "2026-11-10",
-      "review_count": 1,
-      "updated_at": "2026-11-07T02:45:51Z"
+      "last_reviewed_at": "2026-12-12T15:44:50Z",
+      "next_due": "2026-12-18",
+      "review_count": 2,
+      "updated_at": "2026-12-12T15:44:50Z"
     },
     "hand-of-straights": {
       "active": true,
