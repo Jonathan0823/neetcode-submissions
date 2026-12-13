@@ -274,6 +274,13 @@
   },
   {
     "active": true,
+    "first_submission_at": "2026-12-13T09:04:17+07:00",
+    "id": "edit-distance",
+    "path": "Data Structures & Algorithms/edit-distance",
+    "slug": "edit-distance"
+  },
+  {
+    "active": true,
     "first_submission_at": "2026-09-15T05:07:29+07:00",
     "id": "evaluate-reverse-polish-notation",
     "path": "Data Structures & Algorithms/evaluate-reverse-polish-notation",
