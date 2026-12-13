@@ -813,6 +813,13 @@
   },
   {
     "active": true,
+    "first_submission_at": "2026-12-14T04:55:09+07:00",
+    "id": "rotate-matrix",
+    "path": "Data Structures & Algorithms/rotate-matrix",
+    "slug": "rotate-matrix"
+  },
+  {
+    "active": true,
     "first_submission_at": "2026-11-13T05:07:22+07:00",
     "id": "rotting-fruit",
     "path": "Data Structures & Algorithms/rotting-fruit",
