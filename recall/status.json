@@ -1,14 +1,14 @@
 {
-  "last_queue_generated": "2026-12-12",
-  "last_sync": "2026-12-13T02:04:27.493467+00:00",
+  "last_queue_generated": "2026-12-13",
+  "last_sync": "2026-12-13T06:47:27.946187+00:00",
   "pending_acknowledgements": 0,
   "queue_count": 3,
-  "queue_issue": 104,
-  "queue_problem": "guess-number-higher-or-lower",
+  "queue_issue": 105,
+  "queue_problem": "remove-node-from-end-of-linked-list",
   "queue_problem_ids": [
-    "guess-number-higher-or-lower",
-    "merge-strings-alternately",
-    "remove-element"
+    "remove-node-from-end-of-linked-list",
+    "max-area-of-island",
+    "remove-duplicates-from-sorted-array"
   ],
   "rebuild_at": "2026-09-22T02:53:01.430029+00:00",
   "review_errors": [],
