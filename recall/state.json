@@ -2161,9 +2161,7 @@
       "updated_at": "2026-12-07T12:15:24Z"
     }
   },
-  "pending_acknowledgements": [
-    106
-  ],
+  "pending_acknowledgements": [],
   "problems": {
     "4sum": {
       "active": true,
@@ -3271,6 +3269,15 @@
       "next_due": "2026-11-21",
       "review_count": 4,
       "updated_at": "2026-11-09T06:45:44Z"
+    },
+    "spiral-matrix": {
+      "active": true,
+      "interval_days": 0,
+      "last_rating": null,
+      "last_reviewed_at": null,
+      "next_due": "2026-12-16",
+      "review_count": 0,
+      "updated_at": null
     },
     "string-encode-and-decode": {
       "active": true,

@@ -862,6 +862,13 @@
   },
   {
     "active": true,
+    "first_submission_at": "2026-12-15T04:55:35+07:00",
+    "id": "spiral-matrix",
+    "path": "Data Structures & Algorithms/spiral-matrix",
+    "slug": "spiral-matrix"
+  },
+  {
+    "active": true,
     "first_submission_at": "2026-09-17T05:27:00+07:00",
     "id": "string-encode-and-decode",
     "path": "Data Structures & Algorithms/string-encode-and-decode",
