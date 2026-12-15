@@ -1,6 +1,6 @@
 {
   "last_queue_generated": "2026-12-15",
-  "last_sync": "2026-12-15T13:25:02.177494+00:00",
+  "last_sync": "2026-12-15T13:25:33.470510+00:00",
   "pending_acknowledgements": 0,
   "queue_count": 3,
   "queue_issue": 107,
@@ -11,7 +11,9 @@
     "islands-and-treasure"
   ],
   "rebuild_at": "2026-09-22T02:53:01.430029+00:00",
-  "review_errors": [],
+  "review_errors": [
+    "Issue #107: edit attribution is unavailable or unauthorized"
+  ],
   "scheduler_version": 1,
   "submission_folders": 143,
   "tracked_problems": 143,
