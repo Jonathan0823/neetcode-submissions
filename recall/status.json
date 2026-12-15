@@ -1,7 +1,7 @@
 {
   "last_queue_generated": "2026-12-15",
-  "last_sync": "2026-12-15T13:26:05.709096+00:00",
-  "pending_acknowledgements": 0,
+  "last_sync": "2026-12-15T13:29:02.126866+00:00",
+  "pending_acknowledgements": 1,
   "queue_count": 3,
   "queue_issue": 107,
   "queue_problem": "level-order-traversal-of-binary-tree",
@@ -11,9 +11,7 @@
     "islands-and-treasure"
   ],
   "rebuild_at": "2026-09-22T02:53:01.430029+00:00",
-  "review_errors": [
-    "Issue #107: edit attribution is unavailable or unauthorized"
-  ],
+  "review_errors": [],
   "scheduler_version": 1,
   "submission_folders": 143,
   "tracked_problems": 143,
