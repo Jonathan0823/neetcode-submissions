@@ -855,6 +855,13 @@
   },
   {
     "active": true,
+    "first_submission_at": "2026-12-16T05:13:53+07:00",
+    "id": "set-zeroes-in-matrix",
+    "path": "Data Structures & Algorithms/set-zeroes-in-matrix",
+    "slug": "set-zeroes-in-matrix"
+  },
+  {
+    "active": true,
     "first_submission_at": "2026-09-07T05:02:22+07:00",
     "id": "single-number",
     "path": "Data Structures & Algorithms/single-number",

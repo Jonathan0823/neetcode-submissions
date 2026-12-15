@@ -3284,6 +3284,15 @@
       "review_count": 2,
       "updated_at": "2026-12-14T07:28:57Z"
     },
+    "set-zeroes-in-matrix": {
+      "active": true,
+      "interval_days": 0,
+      "last_rating": null,
+      "last_reviewed_at": null,
+      "next_due": "2026-12-17",
+      "review_count": 0,
+      "updated_at": null
+    },
     "single-number": {
       "active": true,
       "interval_days": 12,
