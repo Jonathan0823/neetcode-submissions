@@ -839,6 +839,16 @@
         "valid-sudoku",
         "find-duplicate-integer"
       ]
+    },
+    "2026-12-15": {
+      "created_at": "2026-12-15T13:13:47.013583+00:00",
+      "issue_number": 107,
+      "problem_id": "level-order-traversal-of-binary-tree",
+      "problem_ids": [
+        "level-order-traversal-of-binary-tree",
+        "clone-graph",
+        "islands-and-treasure"
+      ]
     }
   },
   "daily_issues": {
@@ -910,6 +920,15 @@
         "search-insert-position",
         "valid-sudoku",
         "find-duplicate-integer"
+      ]
+    },
+    "107": {
+      "day": "2026-12-15",
+      "problem_id": "level-order-traversal-of-binary-tree",
+      "problem_ids": [
+        "level-order-traversal-of-binary-tree",
+        "clone-graph",
+        "islands-and-treasure"
       ]
     },
     "11": {
