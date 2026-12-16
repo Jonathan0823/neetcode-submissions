@@ -1,6 +1,6 @@
 {
   "last_queue_generated": "2026-12-16",
-  "last_sync": "2026-12-16T21:53:17.649079+00:00",
+  "last_sync": "2026-12-16T22:10:28.097312+00:00",
   "pending_acknowledgements": 0,
   "queue_count": 3,
   "queue_issue": 108,
@@ -13,8 +13,8 @@
   "rebuild_at": "2026-09-22T02:53:01.430029+00:00",
   "review_errors": [],
   "scheduler_version": 1,
-  "submission_folders": 144,
-  "tracked_problems": 144,
+  "submission_folders": 145,
+  "tracked_problems": 145,
   "unsynced": 0,
   "version": 1
 }

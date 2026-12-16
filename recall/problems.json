@@ -736,6 +736,13 @@
   },
   {
     "active": true,
+    "first_submission_at": "2026-12-17T05:10:18+07:00",
+    "id": "pow-x-n",
+    "path": "Data Structures & Algorithms/pow-x-n",
+    "slug": "pow-x-n"
+  },
+  {
+    "active": true,
     "first_submission_at": "2026-10-11T05:43:07+07:00",
     "id": "products-of-array-discluding-self",
     "path": "Data Structures & Algorithms/products-of-array-discluding-self",

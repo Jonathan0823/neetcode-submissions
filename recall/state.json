@@ -3154,6 +3154,15 @@
       "review_count": 5,
       "updated_at": "2026-12-02T07:20:53Z"
     },
+    "pow-x-n": {
+      "active": true,
+      "interval_days": 0,
+      "last_rating": null,
+      "last_reviewed_at": null,
+      "next_due": "2026-12-18",
+      "review_count": 0,
+      "updated_at": null
+    },
     "products-of-array-discluding-self": {
       "active": true,
       "interval_days": 1,
