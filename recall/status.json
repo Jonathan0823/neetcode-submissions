@@ -1,14 +1,14 @@
 {
-  "last_queue_generated": "2026-12-16",
-  "last_sync": "2026-12-16T22:10:28.097312+00:00",
+  "last_queue_generated": "2026-12-17",
+  "last_sync": "2026-12-16T23:21:42.685053+00:00",
   "pending_acknowledgements": 0,
   "queue_count": 3,
-  "queue_issue": 108,
+  "queue_issue": 109,
   "queue_problem": "anagram-groups",
   "queue_problem_ids": [
     "anagram-groups",
-    "binary-tree-inorder-traversal",
-    "binary-tree-postorder-traversal"
+    "combination-target-sum",
+    "rotting-fruit"
   ],
   "rebuild_at": "2026-09-22T02:53:01.430029+00:00",
   "review_errors": [],

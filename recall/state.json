@@ -859,6 +859,16 @@
         "binary-tree-inorder-traversal",
         "binary-tree-postorder-traversal"
       ]
+    },
+    "2026-12-17": {
+      "created_at": "2026-12-16T23:21:42.685053+00:00",
+      "issue_number": 109,
+      "problem_id": "anagram-groups",
+      "problem_ids": [
+        "anagram-groups",
+        "combination-target-sum",
+        "rotting-fruit"
+      ]
     }
   },
   "daily_issues": {
@@ -948,6 +958,15 @@
         "anagram-groups",
         "binary-tree-inorder-traversal",
         "binary-tree-postorder-traversal"
+      ]
+    },
+    "109": {
+      "day": "2026-12-17",
+      "problem_id": "anagram-groups",
+      "problem_ids": [
+        "anagram-groups",
+        "combination-target-sum",
+        "rotting-fruit"
       ]
     },
     "11": {
