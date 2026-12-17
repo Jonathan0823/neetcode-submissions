@@ -1,6 +1,6 @@
 {
   "last_queue_generated": "2026-12-17",
-  "last_sync": "2026-12-17T00:07:58.744724+00:00",
+  "last_sync": "2026-12-17T07:30:25.912059+00:00",
   "pending_acknowledgements": 0,
   "queue_count": 3,
   "queue_issue": 109,
@@ -11,7 +11,9 @@
     "rotting-fruit"
   ],
   "rebuild_at": "2026-09-22T02:53:01.430029+00:00",
-  "review_errors": [],
+  "review_errors": [
+    "Issue #109: edit attribution is unavailable or unauthorized"
+  ],
   "scheduler_version": 1,
   "submission_folders": 145,
   "tracked_problems": 145,
