@@ -871,7 +871,7 @@
       ]
     },
     "2026-12-18": {
-      "created_at": "2026-12-17T20:59:36.057060+00:00",
+      "created_at": "2026-12-17T20:59:40Z",
       "issue_number": 110,
       "problem_id": "subsets",
       "problem_ids": [
@@ -3078,6 +3078,15 @@
       "next_due": "2026-11-16",
       "review_count": 4,
       "updated_at": "2026-11-13T00:11:05Z"
+    },
+    "multiply-strings": {
+      "active": true,
+      "interval_days": 0,
+      "last_rating": null,
+      "last_reviewed_at": null,
+      "next_due": "2026-12-19",
+      "review_count": 0,
+      "updated_at": null
     },
     "n-ary-tree-postorder-traversal": {
       "active": true,

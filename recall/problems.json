@@ -645,6 +645,13 @@
   },
   {
     "active": true,
+    "first_submission_at": "2026-12-18T05:16:28+07:00",
+    "id": "multiply-strings",
+    "path": "Data Structures & Algorithms/multiply-strings",
+    "slug": "multiply-strings"
+  },
+  {
+    "active": true,
     "first_submission_at": "2026-12-03T15:49:18+07:00",
     "id": "n-ary-tree-postorder-traversal",
     "path": "Data Structures & Algorithms/n-ary-tree-postorder-traversal",
