@@ -869,6 +869,16 @@
         "combination-target-sum",
         "rotting-fruit"
       ]
+    },
+    "2026-12-18": {
+      "created_at": "2026-12-17T20:59:36.057060+00:00",
+      "issue_number": 110,
+      "problem_id": "subsets",
+      "problem_ids": [
+        "subsets",
+        "binary-tree-preorder-traversal",
+        "longest-common-prefix"
+      ]
     }
   },
   "daily_issues": {
@@ -974,6 +984,15 @@
       "problem_id": "non-cyclical-number",
       "problem_ids": [
         "non-cyclical-number"
+      ]
+    },
+    "110": {
+      "day": "2026-12-18",
+      "problem_id": "subsets",
+      "problem_ids": [
+        "subsets",
+        "binary-tree-preorder-traversal",
+        "longest-common-prefix"
       ]
     },
     "12": {
@@ -2230,9 +2249,7 @@
       "updated_at": "2026-12-07T12:15:24Z"
     }
   },
-  "pending_acknowledgements": [
-    109
-  ],
+  "pending_acknowledgements": [],
   "problems": {
     "4sum": {
       "active": true,

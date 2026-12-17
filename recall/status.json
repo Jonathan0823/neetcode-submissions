@@ -1,14 +1,14 @@
 {
-  "last_queue_generated": "2026-12-17",
-  "last_sync": "2026-12-17T07:35:08.915894+00:00",
-  "pending_acknowledgements": 1,
+  "last_queue_generated": "2026-12-18",
+  "last_sync": "2026-12-17T20:59:36.057060+00:00",
+  "pending_acknowledgements": 0,
   "queue_count": 3,
-  "queue_issue": 109,
-  "queue_problem": "anagram-groups",
+  "queue_issue": 110,
+  "queue_problem": "subsets",
   "queue_problem_ids": [
-    "anagram-groups",
-    "combination-target-sum",
-    "rotting-fruit"
+    "subsets",
+    "binary-tree-preorder-traversal",
+    "longest-common-prefix"
   ],
   "rebuild_at": "2026-09-22T02:53:01.430029+00:00",
   "review_errors": [],
