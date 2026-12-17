@@ -1853,6 +1853,10 @@
       "actor": "Jonathan0823",
       "updated_at": "2026-12-17T00:07:12Z"
     },
+    "109": {
+      "actor": "Jonathan0823",
+      "updated_at": "2026-12-17T00:07:38Z"
+    },
     "11": {
       "actor": "Jonathan0823",
       "updated_at": "2026-09-22T07:59:41Z"
@@ -2226,9 +2230,7 @@
       "updated_at": "2026-12-07T12:15:24Z"
     }
   },
-  "pending_acknowledgements": [
-    108
-  ],
+  "pending_acknowledgements": [],
   "problems": {
     "4sum": {
       "active": true,
@@ -2250,12 +2252,12 @@
     },
     "anagram-groups": {
       "active": true,
-      "interval_days": 24,
+      "interval_days": 48,
       "last_rating": "remembered",
-      "last_reviewed_at": "2026-12-17T00:07:12Z",
-      "next_due": "2027-01-10",
-      "review_count": 5,
-      "updated_at": "2026-12-17T00:07:12Z"
+      "last_reviewed_at": "2026-12-17T00:07:38Z",
+      "next_due": "2027-02-03",
+      "review_count": 6,
+      "updated_at": "2026-12-17T00:07:38Z"
     },
     "balanced-binary-tree": {
       "active": true,
