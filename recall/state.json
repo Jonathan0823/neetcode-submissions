@@ -1903,6 +1903,10 @@
       "actor": "Jonathan0823",
       "updated_at": "2026-12-18T11:41:58Z"
     },
+    "111": {
+      "actor": "Jonathan0823",
+      "updated_at": "2026-12-19T00:12:33Z"
+    },
     "12": {
       "actor": "Jonathan0823",
       "updated_at": "2026-09-22T08:11:26Z"
@@ -2321,12 +2325,12 @@
     },
     "binary-search": {
       "active": true,
-      "interval_days": 12,
+      "interval_days": 24,
       "last_rating": "remembered",
-      "last_reviewed_at": "2026-11-04T01:16:20Z",
-      "next_due": "2026-11-16",
-      "review_count": 4,
-      "updated_at": "2026-11-04T01:16:20Z"
+      "last_reviewed_at": "2026-12-19T00:12:33Z",
+      "next_due": "2027-01-12",
+      "review_count": 5,
+      "updated_at": "2026-12-19T00:12:33Z"
     },
     "binary-tree-diameter": {
       "active": true,
