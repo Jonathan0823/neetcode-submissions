@@ -1928,7 +1928,7 @@
     },
     "112": {
       "actor": "Jonathan0823",
-      "updated_at": "2026-12-19T23:16:49Z"
+      "updated_at": "2026-12-19T23:26:14Z"
     },
     "12": {
       "actor": "Jonathan0823",
@@ -3500,12 +3500,12 @@
     },
     "surrounded-regions": {
       "active": true,
-      "interval_days": 0,
-      "last_rating": null,
-      "last_reviewed_at": null,
-      "next_due": "2026-11-16",
-      "review_count": 0,
-      "updated_at": null
+      "interval_days": 2,
+      "last_rating": "hint",
+      "last_reviewed_at": "2026-12-19T23:26:14Z",
+      "next_due": "2026-12-22",
+      "review_count": 1,
+      "updated_at": "2026-12-19T23:26:14Z"
     },
     "target-sum": {
       "active": true,
