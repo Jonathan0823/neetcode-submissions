@@ -1,14 +1,14 @@
 {
-  "last_queue_generated": "2026-12-19",
-  "last_sync": "2026-12-19T00:45:30.045522+00:00",
+  "last_queue_generated": "2026-12-20",
+  "last_sync": "2026-12-19T20:08:07.432364+00:00",
   "pending_acknowledgements": 0,
   "queue_count": 3,
-  "queue_issue": 111,
-  "queue_problem": "pacific-atlantic-water-flow",
+  "queue_issue": 112,
+  "queue_problem": "concatenation-of-array",
   "queue_problem_ids": [
-    "pacific-atlantic-water-flow",
-    "binary-search",
-    "combination-target-sum-ii"
+    "concatenation-of-array",
+    "missing-number",
+    "surrounded-regions"
   ],
   "rebuild_at": "2026-09-22T02:53:01.430029+00:00",
   "review_errors": [],
