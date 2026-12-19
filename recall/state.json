@@ -1926,6 +1926,10 @@
       "actor": "Jonathan0823",
       "updated_at": "2026-12-19T00:23:51Z"
     },
+    "112": {
+      "actor": "Jonathan0823",
+      "updated_at": "2026-12-19T23:16:49Z"
+    },
     "12": {
       "actor": "Jonathan0823",
       "updated_at": "2026-09-22T08:11:26Z"
@@ -3127,12 +3131,12 @@
     },
     "missing-number": {
       "active": true,
-      "interval_days": 3,
-      "last_rating": "remembered",
-      "last_reviewed_at": "2026-11-13T00:11:05Z",
-      "next_due": "2026-11-16",
-      "review_count": 4,
-      "updated_at": "2026-11-13T00:11:05Z"
+      "interval_days": 2,
+      "last_rating": "hint",
+      "last_reviewed_at": "2026-12-19T23:16:49Z",
+      "next_due": "2026-12-22",
+      "review_count": 5,
+      "updated_at": "2026-12-19T23:16:49Z"
     },
     "multiply-strings": {
       "active": true,
