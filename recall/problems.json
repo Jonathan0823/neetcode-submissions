@@ -638,6 +638,13 @@
   },
   {
     "active": true,
+    "first_submission_at": "2026-12-21T05:05:55+07:00",
+    "id": "min-cost-to-connect-points",
+    "path": "Data Structures & Algorithms/min-cost-to-connect-points",
+    "slug": "min-cost-to-connect-points"
+  },
+  {
+    "active": true,
     "first_submission_at": "2026-09-13T07:57:24+07:00",
     "id": "minimum-stack",
     "path": "Data Structures & Algorithms/minimum-stack",

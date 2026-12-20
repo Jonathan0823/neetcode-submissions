@@ -901,7 +901,7 @@
       ]
     },
     "2026-12-21": {
-      "created_at": "2026-12-20T20:29:48.750508+00:00",
+      "created_at": "2026-12-20T20:29:53Z",
       "issue_number": 113,
       "problem_id": "validate-parentheses",
       "problem_ids": [
@@ -3138,6 +3138,15 @@
       "next_due": "2026-11-25",
       "review_count": 1,
       "updated_at": "2026-11-23T06:19:14Z"
+    },
+    "min-cost-to-connect-points": {
+      "active": true,
+      "interval_days": 0,
+      "last_rating": null,
+      "last_reviewed_at": null,
+      "next_due": "2026-12-22",
+      "review_count": 0,
+      "updated_at": null
     },
     "minimum-stack": {
       "active": true,
