@@ -1,14 +1,14 @@
 {
-  "last_queue_generated": "2026-12-20",
-  "last_sync": "2026-12-20T00:17:47.681049+00:00",
+  "last_queue_generated": "2026-12-21",
+  "last_sync": "2026-12-20T20:29:48.750508+00:00",
   "pending_acknowledgements": 0,
   "queue_count": 3,
-  "queue_issue": 112,
-  "queue_problem": "concatenation-of-array",
+  "queue_issue": 113,
+  "queue_problem": "validate-parentheses",
   "queue_problem_ids": [
-    "concatenation-of-array",
-    "missing-number",
-    "surrounded-regions"
+    "validate-parentheses",
+    "car-fleet",
+    "course-schedule"
   ],
   "rebuild_at": "2026-09-22T02:53:01.430029+00:00",
   "review_errors": [],

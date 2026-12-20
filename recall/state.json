@@ -899,6 +899,16 @@
         "missing-number",
         "surrounded-regions"
       ]
+    },
+    "2026-12-21": {
+      "created_at": "2026-12-20T20:29:48.750508+00:00",
+      "issue_number": 113,
+      "problem_id": "validate-parentheses",
+      "problem_ids": [
+        "validate-parentheses",
+        "car-fleet",
+        "course-schedule"
+      ]
     }
   },
   "daily_issues": {
@@ -1031,6 +1041,15 @@
         "concatenation-of-array",
         "missing-number",
         "surrounded-regions"
+      ]
+    },
+    "113": {
+      "day": "2026-12-21",
+      "problem_id": "validate-parentheses",
+      "problem_ids": [
+        "validate-parentheses",
+        "car-fleet",
+        "course-schedule"
       ]
     },
     "12": {
