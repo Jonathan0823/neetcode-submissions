@@ -666,6 +666,13 @@
   },
   {
     "active": true,
+    "first_submission_at": "2026-12-20T07:17:36+07:00",
+    "id": "network-delay-time",
+    "path": "Data Structures & Algorithms/network-delay-time",
+    "slug": "network-delay-time"
+  },
+  {
+    "active": true,
     "first_submission_at": "2026-09-07T05:02:22+07:00",
     "id": "non-cyclical-number",
     "path": "Data Structures & Algorithms/non-cyclical-number",
