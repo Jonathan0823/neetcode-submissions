@@ -1949,6 +1949,10 @@
       "actor": "Jonathan0823",
       "updated_at": "2026-12-19T23:31:37Z"
     },
+    "113": {
+      "actor": "Jonathan0823",
+      "updated_at": "2026-12-21T22:22:39Z"
+    },
     "12": {
       "actor": "Jonathan0823",
       "updated_at": "2026-09-22T08:11:26Z"
@@ -3645,12 +3649,12 @@
     },
     "validate-parentheses": {
       "active": true,
-      "interval_days": 3,
-      "last_rating": "remembered",
-      "last_reviewed_at": "2026-11-13T00:50:20Z",
-      "next_due": "2026-11-16",
-      "review_count": 4,
-      "updated_at": "2026-11-13T00:50:20Z"
+      "interval_days": 2,
+      "last_rating": "hint",
+      "last_reviewed_at": "2026-12-21T22:22:39Z",
+      "next_due": "2026-12-24",
+      "review_count": 5,
+      "updated_at": "2026-12-21T22:22:39Z"
     },
     "word-break": {
       "active": true,
