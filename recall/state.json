@@ -1951,7 +1951,7 @@
     },
     "113": {
       "actor": "Jonathan0823",
-      "updated_at": "2026-12-21T22:22:39Z"
+      "updated_at": "2026-12-21T22:32:20Z"
     },
     "12": {
       "actor": "Jonathan0823",
@@ -2452,12 +2452,12 @@
     },
     "car-fleet": {
       "active": true,
-      "interval_days": 2,
-      "last_rating": "hint",
-      "last_reviewed_at": "2026-11-15T15:27:11Z",
-      "next_due": "2026-11-17",
-      "review_count": 4,
-      "updated_at": "2026-11-15T15:27:11Z"
+      "interval_days": 3,
+      "last_rating": "remembered",
+      "last_reviewed_at": "2026-12-21T22:32:20Z",
+      "next_due": "2026-12-25",
+      "review_count": 5,
+      "updated_at": "2026-12-21T22:32:20Z"
     },
     "climbing-stairs": {
       "active": true,
