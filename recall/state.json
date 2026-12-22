@@ -1974,7 +1974,7 @@
     },
     "114": {
       "actor": "Jonathan0823",
-      "updated_at": "2026-12-22T08:19:13Z"
+      "updated_at": "2026-12-22T08:30:01Z"
     },
     "12": {
       "actor": "Jonathan0823",
@@ -3042,12 +3042,12 @@
     },
     "majority-element": {
       "active": true,
-      "interval_days": 3,
+      "interval_days": 6,
       "last_rating": "remembered",
-      "last_reviewed_at": "2026-11-14T01:09:20Z",
-      "next_due": "2026-11-17",
-      "review_count": 2,
-      "updated_at": "2026-11-14T01:09:20Z"
+      "last_reviewed_at": "2026-12-22T08:30:01Z",
+      "next_due": "2026-12-28",
+      "review_count": 3,
+      "updated_at": "2026-12-22T08:30:01Z"
     },
     "max-area-of-island": {
       "active": true,
