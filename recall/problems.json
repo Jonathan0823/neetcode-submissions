@@ -106,6 +106,13 @@
   },
   {
     "active": true,
+    "first_submission_at": "2026-12-23T05:04:12+07:00",
+    "id": "cheapest-flight-path",
+    "path": "Data Structures & Algorithms/cheapest-flight-path",
+    "slug": "cheapest-flight-path"
+  },
+  {
+    "active": true,
     "first_submission_at": "2026-09-10T09:39:14+07:00",
     "id": "climbing-stairs",
     "path": "Data Structures & Algorithms/climbing-stairs",
