@@ -1972,6 +1972,10 @@
       "actor": "Jonathan0823",
       "updated_at": "2026-12-21T22:32:20Z"
     },
+    "114": {
+      "actor": "Jonathan0823",
+      "updated_at": "2026-12-22T08:19:13Z"
+    },
     "12": {
       "actor": "Jonathan0823",
       "updated_at": "2026-09-22T08:11:26Z"
@@ -2624,12 +2628,12 @@
     },
     "course-schedule": {
       "active": true,
-      "interval_days": 0,
-      "last_rating": null,
-      "last_reviewed_at": null,
-      "next_due": "2026-11-17",
-      "review_count": 0,
-      "updated_at": null
+      "interval_days": 1,
+      "last_rating": "forgot",
+      "last_reviewed_at": "2026-12-22T08:19:13Z",
+      "next_due": "2026-12-23",
+      "review_count": 1,
+      "updated_at": "2026-12-22T08:19:13Z"
     },
     "course-schedule-ii": {
       "active": true,
