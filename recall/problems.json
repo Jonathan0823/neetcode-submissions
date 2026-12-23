@@ -995,6 +995,13 @@
   },
   {
     "active": true,
+    "first_submission_at": "2026-12-24T05:02:33+07:00",
+    "id": "trapping-rain-water",
+    "path": "Data Structures & Algorithms/trapping-rain-water",
+    "slug": "trapping-rain-water"
+  },
+  {
+    "active": true,
     "first_submission_at": "2026-09-07T05:02:22+07:00",
     "id": "two-integer-sum",
     "path": "Data Structures & Algorithms/two-integer-sum",
