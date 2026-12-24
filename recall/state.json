@@ -2016,7 +2016,7 @@
     },
     "116": {
       "actor": "Jonathan0823",
-      "updated_at": "2026-12-24T06:41:16Z"
+      "updated_at": "2026-12-24T06:43:42Z"
     },
     "12": {
       "actor": "Jonathan0823",
@@ -2994,12 +2994,12 @@
     },
     "length-of-last-word": {
       "active": true,
-      "interval_days": 3,
+      "interval_days": 6,
       "last_rating": "remembered",
-      "last_reviewed_at": "2026-11-15T03:31:10Z",
-      "next_due": "2026-11-18",
-      "review_count": 1,
-      "updated_at": "2026-11-15T03:31:10Z"
+      "last_reviewed_at": "2026-12-24T06:43:42Z",
+      "next_due": "2026-12-30",
+      "review_count": 2,
+      "updated_at": "2026-12-24T06:43:42Z"
     },
     "level-order-traversal-of-binary-tree": {
       "active": true,
