@@ -1,7 +1,7 @@
 {
   "last_queue_generated": "2026-12-26",
-  "last_sync": "2026-12-25T22:42:58.183940+00:00",
-  "pending_acknowledgements": 1,
+  "last_sync": "2026-12-25T22:58:14.034569+00:00",
+  "pending_acknowledgements": 0,
   "queue_count": 3,
   "queue_issue": 118,
   "queue_problem": "number-of-senior-citizens",
@@ -13,8 +13,8 @@
   "rebuild_at": "2026-09-22T02:53:01.430029+00:00",
   "review_errors": [],
   "scheduler_version": 1,
-  "submission_folders": 151,
-  "tracked_problems": 151,
+  "submission_folders": 152,
+  "tracked_problems": 152,
   "unsynced": 0,
   "version": 1
 }

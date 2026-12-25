@@ -260,6 +260,13 @@
   },
   {
     "active": true,
+    "first_submission_at": "2026-12-26T05:58:02+07:00",
+    "id": "design-hashset",
+    "path": "Data Structures & Algorithms/design-hashset",
+    "slug": "design-hashset"
+  },
+  {
+    "active": true,
     "first_submission_at": "2026-10-17T06:29:47+07:00",
     "id": "design-twitter-feed",
     "path": "Data Structures & Algorithms/design-twitter-feed",
