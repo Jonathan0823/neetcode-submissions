@@ -1,14 +1,14 @@
 {
-  "last_queue_generated": "2026-12-25",
-  "last_sync": "2026-12-25T03:50:52.478378+00:00",
-  "pending_acknowledgements": 1,
+  "last_queue_generated": "2026-12-26",
+  "last_sync": "2026-12-25T21:52:39.056280+00:00",
+  "pending_acknowledgements": 0,
   "queue_count": 3,
-  "queue_issue": 117,
-  "queue_problem": "count-good-nodes-in-binary-tree",
+  "queue_issue": 118,
+  "queue_problem": "number-of-senior-citizens",
   "queue_problem_ids": [
-    "count-good-nodes-in-binary-tree",
-    "find-minimum-in-rotated-sorted-array",
-    "max-consecutive-ones"
+    "number-of-senior-citizens",
+    "string-encode-and-decode",
+    "valid-tree"
   ],
   "rebuild_at": "2026-09-22T02:53:01.430029+00:00",
   "review_errors": [],

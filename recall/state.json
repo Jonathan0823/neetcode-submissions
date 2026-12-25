@@ -949,6 +949,16 @@
         "find-minimum-in-rotated-sorted-array",
         "max-consecutive-ones"
       ]
+    },
+    "2026-12-26": {
+      "created_at": "2026-12-25T21:52:39.056280+00:00",
+      "issue_number": 118,
+      "problem_id": "number-of-senior-citizens",
+      "problem_ids": [
+        "number-of-senior-citizens",
+        "string-encode-and-decode",
+        "valid-tree"
+      ]
     }
   },
   "daily_issues": {
@@ -1126,6 +1136,15 @@
         "count-good-nodes-in-binary-tree",
         "find-minimum-in-rotated-sorted-array",
         "max-consecutive-ones"
+      ]
+    },
+    "118": {
+      "day": "2026-12-26",
+      "problem_id": "number-of-senior-citizens",
+      "problem_ids": [
+        "number-of-senior-citizens",
+        "string-encode-and-decode",
+        "valid-tree"
       ]
     },
     "12": {
@@ -2410,9 +2429,7 @@
       "updated_at": "2026-12-07T12:15:24Z"
     }
   },
-  "pending_acknowledgements": [
-    117
-  ],
+  "pending_acknowledgements": [],
   "problems": {
     "4sum": {
       "active": true,
