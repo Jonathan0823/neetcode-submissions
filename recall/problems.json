@@ -260,6 +260,13 @@
   },
   {
     "active": true,
+    "first_submission_at": "2026-12-27T06:52:34+07:00",
+    "id": "design-hashmap",
+    "path": "Data Structures & Algorithms/design-hashmap",
+    "slug": "design-hashmap"
+  },
+  {
+    "active": true,
     "first_submission_at": "2026-12-26T05:58:02+07:00",
     "id": "design-hashset",
     "path": "Data Structures & Algorithms/design-hashset",

@@ -2791,6 +2791,15 @@
       "review_count": 3,
       "updated_at": "2026-11-29T00:49:38Z"
     },
+    "design-hashmap": {
+      "active": true,
+      "interval_days": 0,
+      "last_rating": null,
+      "last_reviewed_at": null,
+      "next_due": "2026-12-28",
+      "review_count": 0,
+      "updated_at": null
+    },
     "design-hashset": {
       "active": true,
       "interval_days": 0,
