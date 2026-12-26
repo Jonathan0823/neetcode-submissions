@@ -959,6 +959,16 @@
         "string-encode-and-decode",
         "valid-tree"
       ]
+    },
+    "2026-12-27": {
+      "created_at": "2026-12-26T20:41:38.578116+00:00",
+      "issue_number": 119,
+      "problem_id": "count-connected-components",
+      "problem_ids": [
+        "count-connected-components",
+        "daily-temperatures",
+        "generate-parentheses"
+      ]
     }
   },
   "daily_issues": {
@@ -1145,6 +1155,15 @@
         "number-of-senior-citizens",
         "string-encode-and-decode",
         "valid-tree"
+      ]
+    },
+    "119": {
+      "day": "2026-12-27",
+      "problem_id": "count-connected-components",
+      "problem_ids": [
+        "count-connected-components",
+        "daily-temperatures",
+        "generate-parentheses"
       ]
     },
     "12": {

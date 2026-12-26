@@ -1,14 +1,14 @@
 {
-  "last_queue_generated": "2026-12-26",
-  "last_sync": "2026-12-25T22:58:14.034569+00:00",
+  "last_queue_generated": "2026-12-27",
+  "last_sync": "2026-12-26T20:41:38.578116+00:00",
   "pending_acknowledgements": 0,
   "queue_count": 3,
-  "queue_issue": 118,
-  "queue_problem": "number-of-senior-citizens",
+  "queue_issue": 119,
+  "queue_problem": "count-connected-components",
   "queue_problem_ids": [
-    "number-of-senior-citizens",
-    "string-encode-and-decode",
-    "valid-tree"
+    "count-connected-components",
+    "daily-temperatures",
+    "generate-parentheses"
   ],
   "rebuild_at": "2026-09-22T02:53:01.430029+00:00",
   "review_errors": [],
