@@ -969,6 +969,16 @@
         "daily-temperatures",
         "generate-parentheses"
       ]
+    },
+    "2026-12-28": {
+      "created_at": "2026-12-27T21:18:41.037662+00:00",
+      "issue_number": 120,
+      "problem_id": "merge-two-sorted-linked-lists",
+      "problem_ids": [
+        "merge-two-sorted-linked-lists",
+        "redundant-connection",
+        "single-number"
+      ]
     }
   },
   "daily_issues": {
@@ -1171,6 +1181,15 @@
       "problem_id": "plus-one",
       "problem_ids": [
         "plus-one"
+      ]
+    },
+    "120": {
+      "day": "2026-12-28",
+      "problem_id": "merge-two-sorted-linked-lists",
+      "problem_ids": [
+        "merge-two-sorted-linked-lists",
+        "redundant-connection",
+        "single-number"
       ]
     },
     "13": {

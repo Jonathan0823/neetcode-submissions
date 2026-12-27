@@ -1,14 +1,14 @@
 {
-  "last_queue_generated": "2026-12-27",
-  "last_sync": "2026-12-26T23:52:45.178983+00:00",
+  "last_queue_generated": "2026-12-28",
+  "last_sync": "2026-12-27T21:18:41.037662+00:00",
   "pending_acknowledgements": 0,
   "queue_count": 3,
-  "queue_issue": 119,
-  "queue_problem": "count-connected-components",
+  "queue_issue": 120,
+  "queue_problem": "merge-two-sorted-linked-lists",
   "queue_problem_ids": [
-    "count-connected-components",
-    "daily-temperatures",
-    "generate-parentheses"
+    "merge-two-sorted-linked-lists",
+    "redundant-connection",
+    "single-number"
   ],
   "rebuild_at": "2026-09-22T02:53:01.430029+00:00",
   "review_errors": [],
