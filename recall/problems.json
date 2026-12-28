@@ -386,6 +386,13 @@
   },
   {
     "active": true,
+    "first_submission_at": "2026-12-29T04:50:32+07:00",
+    "id": "implement-stack-using-queues",
+    "path": "Data Structures & Algorithms/implement-stack-using-queues",
+    "slug": "implement-stack-using-queues"
+  },
+  {
+    "active": true,
     "first_submission_at": "2026-11-30T05:10:12+07:00",
     "id": "insert-new-interval",
     "path": "Data Structures & Algorithms/insert-new-interval",
