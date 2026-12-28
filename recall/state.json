@@ -2112,7 +2112,7 @@
     },
     "120": {
       "actor": "Jonathan0823",
-      "updated_at": "2026-12-28T23:52:21Z"
+      "updated_at": "2026-12-28T23:53:49Z"
     },
     "13": {
       "actor": "Jonathan0823",
@@ -3671,12 +3671,12 @@
     },
     "single-number": {
       "active": true,
-      "interval_days": 12,
+      "interval_days": 24,
       "last_rating": "remembered",
-      "last_reviewed_at": "2026-11-09T06:45:44Z",
-      "next_due": "2026-11-21",
-      "review_count": 4,
-      "updated_at": "2026-11-09T06:45:44Z"
+      "last_reviewed_at": "2026-12-28T23:53:49Z",
+      "next_due": "2027-01-22",
+      "review_count": 5,
+      "updated_at": "2026-12-28T23:53:49Z"
     },
     "spiral-matrix": {
       "active": true,
