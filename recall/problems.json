@@ -386,6 +386,13 @@
   },
   {
     "active": true,
+    "first_submission_at": "2026-12-30T05:31:11+07:00",
+    "id": "implement-queue-using-stacks",
+    "path": "Data Structures & Algorithms/implement-queue-using-stacks",
+    "slug": "implement-queue-using-stacks"
+  },
+  {
+    "active": true,
     "first_submission_at": "2026-12-29T04:50:32+07:00",
     "id": "implement-stack-using-queues",
     "path": "Data Structures & Algorithms/implement-stack-using-queues",
