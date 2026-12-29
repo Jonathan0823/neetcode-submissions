@@ -2135,7 +2135,7 @@
     },
     "121": {
       "actor": "Jonathan0823",
-      "updated_at": "2026-12-29T08:01:46Z"
+      "updated_at": "2026-12-29T08:11:04Z"
     },
     "13": {
       "actor": "Jonathan0823",
@@ -2502,7 +2502,9 @@
       "updated_at": "2026-12-07T12:15:24Z"
     }
   },
-  "pending_acknowledgements": [],
+  "pending_acknowledgements": [
+    121
+  ],
   "problems": {
     "4sum": {
       "active": true,
@@ -3730,12 +3732,12 @@
     },
     "subsets-ii": {
       "active": true,
-      "interval_days": 3,
-      "last_rating": "remembered",
-      "last_reviewed_at": "2026-11-18T07:27:23Z",
-      "next_due": "2026-11-21",
-      "review_count": 1,
-      "updated_at": "2026-11-18T07:27:23Z"
+      "interval_days": 2,
+      "last_rating": "hint",
+      "last_reviewed_at": "2026-12-29T08:11:04Z",
+      "next_due": "2026-12-31",
+      "review_count": 2,
+      "updated_at": "2026-12-29T08:11:04Z"
     },
     "subtree-of-a-binary-tree": {
       "active": true,
