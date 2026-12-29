@@ -989,6 +989,16 @@
         "add-two-numbers",
         "copy-linked-list-with-random-pointer"
       ]
+    },
+    "2026-12-30": {
+      "created_at": "2026-12-29T22:37:28.647872+00:00",
+      "issue_number": 122,
+      "problem_id": "counting-bits",
+      "problem_ids": [
+        "counting-bits",
+        "find-target-in-rotated-sorted-array",
+        "kth-smallest-integer-in-bst"
+      ]
     }
   },
   "daily_issues": {
@@ -1209,6 +1219,15 @@
         "subsets-ii",
         "add-two-numbers",
         "copy-linked-list-with-random-pointer"
+      ]
+    },
+    "122": {
+      "day": "2026-12-30",
+      "problem_id": "counting-bits",
+      "problem_ids": [
+        "counting-bits",
+        "find-target-in-rotated-sorted-array",
+        "kth-smallest-integer-in-bst"
       ]
     },
     "13": {

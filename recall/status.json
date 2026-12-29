@@ -1,14 +1,14 @@
 {
-  "last_queue_generated": "2026-12-29",
-  "last_sync": "2026-12-29T22:31:22.037551+00:00",
+  "last_queue_generated": "2026-12-30",
+  "last_sync": "2026-12-29T22:37:28.647872+00:00",
   "pending_acknowledgements": 0,
   "queue_count": 3,
-  "queue_issue": 121,
-  "queue_problem": "subsets-ii",
+  "queue_issue": 122,
+  "queue_problem": "counting-bits",
   "queue_problem_ids": [
-    "subsets-ii",
-    "add-two-numbers",
-    "copy-linked-list-with-random-pointer"
+    "counting-bits",
+    "find-target-in-rotated-sorted-array",
+    "kth-smallest-integer-in-bst"
   ],
   "rebuild_at": "2026-09-22T02:53:01.430029+00:00",
   "review_errors": [],
