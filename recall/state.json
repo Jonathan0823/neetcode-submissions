@@ -2112,7 +2112,7 @@
     },
     "120": {
       "actor": "Jonathan0823",
-      "updated_at": "2026-12-28T23:53:49Z"
+      "updated_at": "2026-12-29T00:07:21Z"
     },
     "13": {
       "actor": "Jonathan0823",
@@ -2479,7 +2479,9 @@
       "updated_at": "2026-12-07T12:15:24Z"
     }
   },
-  "pending_acknowledgements": [],
+  "pending_acknowledgements": [
+    120
+  ],
   "problems": {
     "4sum": {
       "active": true,
@@ -3518,12 +3520,12 @@
     },
     "redundant-connection": {
       "active": true,
-      "interval_days": 0,
-      "last_rating": null,
-      "last_reviewed_at": null,
-      "next_due": "2026-11-21",
-      "review_count": 0,
-      "updated_at": null
+      "interval_days": 2,
+      "last_rating": "hint",
+      "last_reviewed_at": "2026-12-29T00:07:21Z",
+      "next_due": "2026-12-31",
+      "review_count": 1,
+      "updated_at": "2026-12-29T00:07:21Z"
     },
     "remove-duplicates-from-sorted-array": {
       "active": true,
