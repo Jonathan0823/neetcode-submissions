@@ -1,14 +1,14 @@
 {
-  "last_queue_generated": "2026-12-28",
-  "last_sync": "2026-12-29T00:07:33.749426+00:00",
-  "pending_acknowledgements": 1,
+  "last_queue_generated": "2026-12-29",
+  "last_sync": "2026-12-29T00:52:39.896489+00:00",
+  "pending_acknowledgements": 0,
   "queue_count": 3,
-  "queue_issue": 120,
-  "queue_problem": "merge-two-sorted-linked-lists",
+  "queue_issue": 121,
+  "queue_problem": "subsets-ii",
   "queue_problem_ids": [
-    "merge-two-sorted-linked-lists",
-    "redundant-connection",
-    "single-number"
+    "subsets-ii",
+    "add-two-numbers",
+    "copy-linked-list-with-random-pointer"
   ],
   "rebuild_at": "2026-09-22T02:53:01.430029+00:00",
   "review_errors": [],

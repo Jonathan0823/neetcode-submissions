@@ -979,6 +979,16 @@
         "redundant-connection",
         "single-number"
       ]
+    },
+    "2026-12-29": {
+      "created_at": "2026-12-29T00:52:39.896489+00:00",
+      "issue_number": 121,
+      "problem_id": "subsets-ii",
+      "problem_ids": [
+        "subsets-ii",
+        "add-two-numbers",
+        "copy-linked-list-with-random-pointer"
+      ]
     }
   },
   "daily_issues": {
@@ -1190,6 +1200,15 @@
         "merge-two-sorted-linked-lists",
         "redundant-connection",
         "single-number"
+      ]
+    },
+    "121": {
+      "day": "2026-12-29",
+      "problem_id": "subsets-ii",
+      "problem_ids": [
+        "subsets-ii",
+        "add-two-numbers",
+        "copy-linked-list-with-random-pointer"
       ]
     },
     "13": {
@@ -2479,9 +2498,7 @@
       "updated_at": "2026-12-07T12:15:24Z"
     }
   },
-  "pending_acknowledgements": [
-    120
-  ],
+  "pending_acknowledgements": [],
   "problems": {
     "4sum": {
       "active": true,
