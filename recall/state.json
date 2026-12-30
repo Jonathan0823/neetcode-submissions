@@ -999,6 +999,16 @@
         "find-target-in-rotated-sorted-array",
         "kth-smallest-integer-in-bst"
       ]
+    },
+    "2026-12-31": {
+      "created_at": "2026-12-30T22:41:50.608742+00:00",
+      "issue_number": 123,
+      "problem_id": "number-of-one-bits",
+      "problem_ids": [
+        "number-of-one-bits",
+        "valid-binary-search-tree",
+        "maximum-subarray"
+      ]
     }
   },
   "daily_issues": {
@@ -1228,6 +1238,15 @@
         "counting-bits",
         "find-target-in-rotated-sorted-array",
         "kth-smallest-integer-in-bst"
+      ]
+    },
+    "123": {
+      "day": "2026-12-31",
+      "problem_id": "number-of-one-bits",
+      "problem_ids": [
+        "number-of-one-bits",
+        "valid-binary-search-tree",
+        "maximum-subarray"
       ]
     },
     "13": {
@@ -2525,9 +2544,7 @@
       "updated_at": "2026-12-07T12:15:24Z"
     }
   },
-  "pending_acknowledgements": [
-    122
-  ],
+  "pending_acknowledgements": [],
   "problems": {
     "4sum": {
       "active": true,
