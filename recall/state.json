@@ -2158,7 +2158,7 @@
     },
     "122": {
       "actor": "Jonathan0823",
-      "updated_at": "2026-12-30T08:40:34Z"
+      "updated_at": "2026-12-30T08:54:28Z"
     },
     "13": {
       "actor": "Jonathan0823",
@@ -2525,7 +2525,9 @@
       "updated_at": "2026-12-07T12:15:24Z"
     }
   },
-  "pending_acknowledgements": [],
+  "pending_acknowledgements": [
+    122
+  ],
   "problems": {
     "4sum": {
       "active": true,
@@ -2952,12 +2954,12 @@
     },
     "find-target-in-rotated-sorted-array": {
       "active": true,
-      "interval_days": 3,
-      "last_rating": "remembered",
-      "last_reviewed_at": "2026-11-19T06:58:59Z",
-      "next_due": "2026-11-22",
-      "review_count": 3,
-      "updated_at": "2026-11-19T06:58:59Z"
+      "interval_days": 2,
+      "last_rating": "hint",
+      "last_reviewed_at": "2026-12-30T08:54:28Z",
+      "next_due": "2027-01-01",
+      "review_count": 4,
+      "updated_at": "2026-12-30T08:54:28Z"
     },
     "gas-station": {
       "active": true,
