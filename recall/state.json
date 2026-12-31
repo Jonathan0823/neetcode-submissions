@@ -2181,7 +2181,7 @@
     },
     "123": {
       "actor": "Jonathan0823",
-      "updated_at": "2026-12-31T02:10:22Z"
+      "updated_at": "2026-12-31T02:16:59Z"
     },
     "13": {
       "actor": "Jonathan0823",
@@ -2548,7 +2548,9 @@
       "updated_at": "2026-12-07T12:15:24Z"
     }
   },
-  "pending_acknowledgements": [],
+  "pending_acknowledgements": [
+    123
+  ],
   "problems": {
     "4sum": {
       "active": true,
@@ -3488,12 +3490,12 @@
     },
     "number-of-one-bits": {
       "active": true,
-      "interval_days": 0,
-      "last_rating": null,
-      "last_reviewed_at": null,
-      "next_due": "2026-11-22",
-      "review_count": 0,
-      "updated_at": null
+      "interval_days": 1,
+      "last_rating": "forgot",
+      "last_reviewed_at": "2026-12-31T02:16:59Z",
+      "next_due": "2027-01-01",
+      "review_count": 1,
+      "updated_at": "2026-12-31T02:16:59Z"
     },
     "number-of-senior-citizens": {
       "active": true,
