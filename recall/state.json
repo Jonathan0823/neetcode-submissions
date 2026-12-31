@@ -2181,7 +2181,7 @@
     },
     "123": {
       "actor": "Jonathan0823",
-      "updated_at": "2026-12-31T02:04:57Z"
+      "updated_at": "2026-12-31T02:10:22Z"
     },
     "13": {
       "actor": "Jonathan0823",
@@ -3335,12 +3335,12 @@
     },
     "maximum-subarray": {
       "active": true,
-      "interval_days": 0,
-      "last_rating": null,
-      "last_reviewed_at": null,
-      "next_due": "2026-11-23",
-      "review_count": 0,
-      "updated_at": null
+      "interval_days": 2,
+      "last_rating": "hint",
+      "last_reviewed_at": "2026-12-31T02:10:22Z",
+      "next_due": "2027-01-02",
+      "review_count": 1,
+      "updated_at": "2026-12-31T02:10:22Z"
     },
     "meeting-schedule": {
       "active": true,
