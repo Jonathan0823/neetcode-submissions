@@ -946,6 +946,13 @@
   },
   {
     "active": true,
+    "first_submission_at": "2026-12-31T08:48:25+07:00",
+    "id": "sqrtx",
+    "path": "Data Structures & Algorithms/sqrtx",
+    "slug": "sqrtx"
+  },
+  {
+    "active": true,
     "first_submission_at": "2026-09-17T05:27:00+07:00",
     "id": "string-encode-and-decode",
     "path": "Data Structures & Algorithms/string-encode-and-decode",

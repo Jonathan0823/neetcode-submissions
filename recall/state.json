@@ -1001,7 +1001,7 @@
       ]
     },
     "2026-12-31": {
-      "created_at": "2026-12-30T22:41:50.608742+00:00",
+      "created_at": "2026-12-30T22:41:54Z",
       "issue_number": 123,
       "problem_id": "number-of-one-bits",
       "problem_ids": [
@@ -3758,6 +3758,15 @@
       "last_rating": null,
       "last_reviewed_at": null,
       "next_due": "2026-12-16",
+      "review_count": 0,
+      "updated_at": null
+    },
+    "sqrtx": {
+      "active": true,
+      "interval_days": 0,
+      "last_rating": null,
+      "last_reviewed_at": null,
+      "next_due": "2027-01-01",
       "review_count": 0,
       "updated_at": null
     },
