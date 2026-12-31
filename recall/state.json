@@ -1009,6 +1009,16 @@
         "valid-binary-search-tree",
         "maximum-subarray"
       ]
+    },
+    "2027-01-01": {
+      "created_at": "2026-12-31T22:32:12.835380+00:00",
+      "issue_number": 124,
+      "problem_id": "products-of-array-discluding-self",
+      "problem_ids": [
+        "products-of-array-discluding-self",
+        "combinations-of-a-phone-number",
+        "jump-game"
+      ]
     }
   },
   "daily_issues": {
@@ -1247,6 +1257,15 @@
         "number-of-one-bits",
         "valid-binary-search-tree",
         "maximum-subarray"
+      ]
+    },
+    "124": {
+      "day": "2027-01-01",
+      "problem_id": "products-of-array-discluding-self",
+      "problem_ids": [
+        "products-of-array-discluding-self",
+        "combinations-of-a-phone-number",
+        "jump-game"
       ]
     },
     "13": {
@@ -2548,9 +2567,7 @@
       "updated_at": "2026-12-07T12:15:24Z"
     }
   },
-  "pending_acknowledgements": [
-    123
-  ],
+  "pending_acknowledgements": [],
   "problems": {
     "4sum": {
       "active": true,

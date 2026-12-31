@@ -1,14 +1,14 @@
 {
-  "last_queue_generated": "2026-12-31",
-  "last_sync": "2026-12-31T02:17:07.520476+00:00",
-  "pending_acknowledgements": 1,
+  "last_queue_generated": "2027-01-01",
+  "last_sync": "2026-12-31T22:32:12.835380+00:00",
+  "pending_acknowledgements": 0,
   "queue_count": 3,
-  "queue_issue": 123,
-  "queue_problem": "number-of-one-bits",
+  "queue_issue": 124,
+  "queue_problem": "products-of-array-discluding-self",
   "queue_problem_ids": [
-    "number-of-one-bits",
-    "valid-binary-search-tree",
-    "maximum-subarray"
+    "products-of-array-discluding-self",
+    "combinations-of-a-phone-number",
+    "jump-game"
   ],
   "rebuild_at": "2026-09-22T02:53:01.430029+00:00",
   "review_errors": [],
