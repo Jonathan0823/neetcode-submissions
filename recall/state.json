@@ -1019,6 +1019,16 @@
         "combinations-of-a-phone-number",
         "jump-game"
       ]
+    },
+    "2027-01-02": {
+      "created_at": "2027-01-01T22:37:10.840317+00:00",
+      "issue_number": 125,
+      "problem_id": "palindrome-partitioning",
+      "problem_ids": [
+        "palindrome-partitioning",
+        "reverse-string",
+        "search-for-word"
+      ]
     }
   },
   "daily_issues": {
@@ -1266,6 +1276,15 @@
         "products-of-array-discluding-self",
         "combinations-of-a-phone-number",
         "jump-game"
+      ]
+    },
+    "125": {
+      "day": "2027-01-02",
+      "problem_id": "palindrome-partitioning",
+      "problem_ids": [
+        "palindrome-partitioning",
+        "reverse-string",
+        "search-for-word"
       ]
     },
     "13": {
@@ -2571,9 +2590,7 @@
       "updated_at": "2026-12-07T12:15:24Z"
     }
   },
-  "pending_acknowledgements": [
-    124
-  ],
+  "pending_acknowledgements": [],
   "problems": {
     "4sum": {
       "active": true,

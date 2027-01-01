@@ -1,14 +1,14 @@
 {
-  "last_queue_generated": "2027-01-01",
-  "last_sync": "2027-01-01T00:38:34.470206+00:00",
-  "pending_acknowledgements": 1,
+  "last_queue_generated": "2027-01-02",
+  "last_sync": "2027-01-01T22:37:10.840317+00:00",
+  "pending_acknowledgements": 0,
   "queue_count": 3,
-  "queue_issue": 124,
-  "queue_problem": "products-of-array-discluding-self",
+  "queue_issue": 125,
+  "queue_problem": "palindrome-partitioning",
   "queue_problem_ids": [
-    "products-of-array-discluding-self",
-    "combinations-of-a-phone-number",
-    "jump-game"
+    "palindrome-partitioning",
+    "reverse-string",
+    "search-for-word"
   ],
   "rebuild_at": "2026-09-22T02:53:01.430029+00:00",
   "review_errors": [],
