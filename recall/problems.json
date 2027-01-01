@@ -442,6 +442,13 @@
   },
   {
     "active": true,
+    "first_submission_at": "2027-01-01T07:22:12+07:00",
+    "id": "island-perimeter",
+    "path": "Data Structures & Algorithms/island-perimeter",
+    "slug": "island-perimeter"
+  },
+  {
+    "active": true,
     "first_submission_at": "2026-11-12T05:21:50+07:00",
     "id": "islands-and-treasure",
     "path": "Data Structures & Algorithms/islands-and-treasure",

@@ -1011,7 +1011,7 @@
       ]
     },
     "2027-01-01": {
-      "created_at": "2026-12-31T22:32:12.835380+00:00",
+      "created_at": "2026-12-31T22:32:20Z",
       "issue_number": 124,
       "problem_id": "products-of-array-discluding-self",
       "problem_ids": [
@@ -3133,6 +3133,15 @@
       "last_rating": null,
       "last_reviewed_at": null,
       "next_due": "2026-12-04",
+      "review_count": 0,
+      "updated_at": null
+    },
+    "island-perimeter": {
+      "active": true,
+      "interval_days": 0,
+      "last_rating": null,
+      "last_reviewed_at": null,
+      "next_due": "2027-01-02",
       "review_count": 0,
       "updated_at": null
     },
