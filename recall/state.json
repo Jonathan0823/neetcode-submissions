@@ -2204,7 +2204,7 @@
     },
     "124": {
       "actor": "Jonathan0823",
-      "updated_at": "2027-01-01T00:29:08Z"
+      "updated_at": "2027-01-01T00:35:08Z"
     },
     "13": {
       "actor": "Jonathan0823",
@@ -3160,12 +3160,12 @@
     },
     "jump-game": {
       "active": true,
-      "interval_days": 0,
-      "last_rating": null,
-      "last_reviewed_at": null,
-      "next_due": "2026-11-24",
-      "review_count": 0,
-      "updated_at": null
+      "interval_days": 2,
+      "last_rating": "hint",
+      "last_reviewed_at": "2027-01-01T00:35:08Z",
+      "next_due": "2027-01-03",
+      "review_count": 1,
+      "updated_at": "2027-01-01T00:35:08Z"
     },
     "jump-game-ii": {
       "active": true,
