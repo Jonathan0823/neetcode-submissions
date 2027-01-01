@@ -1,7 +1,7 @@
 {
   "last_queue_generated": "2027-01-01",
-  "last_sync": "2027-01-01T00:37:28.792062+00:00",
-  "pending_acknowledgements": 0,
+  "last_sync": "2027-01-01T00:38:34.470206+00:00",
+  "pending_acknowledgements": 1,
   "queue_count": 3,
   "queue_issue": 124,
   "queue_problem": "products-of-array-discluding-self",
