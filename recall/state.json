@@ -2225,6 +2225,10 @@
       "actor": "Jonathan0823",
       "updated_at": "2027-01-01T00:38:23Z"
     },
+    "125": {
+      "actor": "Jonathan0823",
+      "updated_at": "2027-01-02T00:37:34Z"
+    },
     "13": {
       "actor": "Jonathan0823",
       "updated_at": "2026-09-22T08:17:45Z"
@@ -3773,12 +3777,12 @@
     },
     "search-for-word": {
       "active": true,
-      "interval_days": 3,
+      "interval_days": 6,
       "last_rating": "remembered",
-      "last_reviewed_at": "2026-11-21T03:06:26Z",
-      "next_due": "2026-11-24",
-      "review_count": 1,
-      "updated_at": "2026-11-21T03:06:26Z"
+      "last_reviewed_at": "2027-01-02T00:37:34Z",
+      "next_due": "2027-01-08",
+      "review_count": 2,
+      "updated_at": "2027-01-02T00:37:34Z"
     },
     "search-insert-position": {
       "active": true,
